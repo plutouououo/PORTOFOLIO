@@ -1,0 +1,2 @@
+Put project screenshots in this folder, e.g. yield.png
+Then reference them in src/data/projects.js as image: '/projects/yield.png'
